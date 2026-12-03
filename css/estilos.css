@@ -5,18 +5,27 @@
    ===================================================== */
 
 :root {
-  --rosa: #b8305f;
-  --rosa-oscuro: #8f2148;
-  --rosa-suave: #fbe9ef;
-  --crema: #fff8f6;
-  --ciruela: #3a1f2b;
-  --gris: #7a6670;
-  --borde: #f0d9e1;
-  --dorado: #c19a52;
+  /* Paleta navideña: cambia estos valores para ajustar toda la tienda */
+  --rojo: #b3202f;
+  --rojo-oscuro: #8a1522;
+  --rojo-suave: #fdebea;
+  --crema: #fffaf2;
+  --tinta: #2a1b1b;
+  --gris: #6f6a66;
+  --borde: #efdcd2;
+  --dorado: #b8892e;
   --blanco: #ffffff;
+  --verde-pino: #1f5c3a;
+  --verde-pino-oscuro: #17452c;
   --verde-whatsapp: #1fa855;
-  --sombra: 0 6px 20px rgba(58, 31, 43, 0.08);
+  --sombra: 0 6px 20px rgba(42, 27, 27, 0.1);
   --radio: 16px;
+
+  /* Nombres antiguos, por si el HTML todavía los usa */
+  --rosa: var(--rojo);
+  --rosa-oscuro: var(--rojo-oscuro);
+  --rosa-suave: var(--rojo-suave);
+  --ciruela: var(--tinta);
 }
 
 * {
@@ -34,7 +43,7 @@ body {
     Arial,
     sans-serif;
   background: var(--crema);
-  color: var(--ciruela);
+  color: var(--tinta);
   line-height: 1.5;
   overflow-x: hidden;
 }
@@ -79,7 +88,7 @@ button {
   width: 40px;
   height: 40px;
   border-radius: 50%;
-  background: linear-gradient(135deg, var(--rosa), var(--dorado));
+  background: linear-gradient(135deg, var(--rojo), var(--dorado));
   color: var(--blanco);
   display: grid;
   place-items: center;
@@ -102,7 +111,7 @@ button {
   display: flex;
   align-items: center;
   gap: 8px;
-  background: var(--rosa);
+  background: var(--rojo);
   color: var(--blanco);
   border: none;
   border-radius: 999px;
@@ -113,11 +122,11 @@ button {
   transition: background 0.2s;
 }
 .btn-orden:hover {
-  background: var(--rosa-oscuro);
+  background: var(--rojo-oscuro);
 }
 .contador {
   background: var(--blanco);
-  color: var(--rosa);
+  color: var(--rojo);
   border-radius: 999px;
   min-width: 22px;
   height: 22px;
@@ -132,7 +141,7 @@ button {
 .portada {
   text-align: center;
   padding: 36px 20px 28px;
-  background: linear-gradient(180deg, var(--rosa-suave), var(--crema));
+  background: linear-gradient(180deg, var(--rojo-suave), var(--crema));
 }
 .portada h2 {
   font-family: "Playfair Display", Georgia, serif;
@@ -152,7 +161,7 @@ button {
   background: var(--blanco);
   border: 1px dashed var(--dorado);
   border-radius: 999px;
-  color: var(--ciruela) !important;
+  color: var(--tinta) !important;
   font-size: 0.85rem !important;
   font-weight: 500;
 }
@@ -187,7 +196,7 @@ button {
   font-size: 0.95rem;
 }
 .caja-buscador:focus-within {
-  border-color: var(--rosa);
+  border-color: var(--rojo);
 }
 .caja-buscador svg {
   color: var(--gris);
@@ -229,11 +238,11 @@ button {
   transition: all 0.2s;
 }
 .chip:hover {
-  border-color: var(--rosa);
+  border-color: var(--rojo);
 }
 .chip.activa {
-  background: var(--rosa);
-  border-color: var(--rosa);
+  background: var(--rojo);
+  border-color: var(--rojo);
   color: var(--blanco);
 }
 
@@ -276,7 +285,7 @@ button {
 }
 .tarjeta-imagen {
   aspect-ratio: 1 / 1;
-  background: var(--rosa-suave);
+  background: var(--rojo-suave);
   border: none;
   padding: 0;
   width: 100%;
@@ -318,7 +327,7 @@ button {
 }
 .precio-actual {
   font-weight: 600;
-  color: var(--rosa);
+  color: var(--rojo);
   font-size: 1rem;
 }
 .precio-original {
@@ -339,12 +348,12 @@ button {
   border-radius: 999px;
 }
 .etiqueta.agotado {
-  background: var(--ciruela);
+  background: var(--tinta);
 }
 
 .btn-agregar {
   margin-top: auto;
-  background: var(--rosa);
+  background: var(--rojo);
   color: var(--blanco);
   border: none;
   border-radius: 999px;
@@ -354,10 +363,10 @@ button {
   transition: background 0.2s;
 }
 .btn-agregar:hover {
-  background: var(--rosa-oscuro);
+  background: var(--rojo-oscuro);
 }
 .btn-agregar:disabled {
-  background: #d9ccd1;
+  background: #d8cdc6;
   cursor: not-allowed;
 }
 .tarjeta.sin-stock .tarjeta-imagen img {
@@ -381,7 +390,7 @@ button {
   flex-wrap: wrap;
 }
 .redes a {
-  color: var(--ciruela);
+  color: var(--tinta);
   text-decoration: none;
   border: 1px solid var(--borde);
   border-radius: 999px;
@@ -389,8 +398,8 @@ button {
   font-size: 0.85rem;
 }
 .redes a:hover {
-  border-color: var(--rosa);
-  color: var(--rosa);
+  border-color: var(--rojo);
+  color: var(--rojo);
 }
 
 /* ---------- Carrito lateral ---------- */
@@ -398,7 +407,7 @@ button {
   position: fixed;
   inset: 0;
   z-index: 30;
-  background: rgba(58, 31, 43, 0.45);
+  background: rgba(42, 27, 27, 0.45);
   opacity: 0;
   pointer-events: none;
   transition: opacity 0.25s;
@@ -421,7 +430,7 @@ button {
   flex-direction: column;
   transform: translateX(100%);
   transition: transform 0.3s ease;
-  box-shadow: -8px 0 30px rgba(58, 31, 43, 0.15);
+  box-shadow: -8px 0 30px rgba(42, 27, 27, 0.15);
 }
 .carrito.abierto {
   transform: translateX(0);
@@ -438,7 +447,7 @@ button {
   font-size: 1.3rem;
 }
 .btn-cerrar {
-  background: var(--rosa-suave);
+  background: var(--rojo-suave);
   border: none;
   border-radius: 50%;
   width: 34px;
@@ -477,7 +486,7 @@ button {
   height: 56px;
   object-fit: cover;
   border-radius: 10px;
-  background: var(--rosa-suave);
+  background: var(--rojo-suave);
 }
 .item-nombre {
   font-size: 0.88rem;
@@ -509,8 +518,8 @@ button {
   line-height: 1;
 }
 .item-controles button:hover {
-  border-color: var(--rosa);
-  color: var(--rosa);
+  border-color: var(--rojo);
+  color: var(--rojo);
 }
 .item-controles span {
   min-width: 20px;
@@ -548,7 +557,7 @@ button {
 }
 .mensaje-ciudad {
   font-size: 0.8rem;
-  color: var(--rosa-oscuro);
+  color: var(--rojo-oscuro);
   min-height: 1em;
 }
 
@@ -606,7 +615,7 @@ button {
   position: fixed;
   inset: 0;
   z-index: 50;
-  background: rgba(58, 31, 43, 0.55);
+  background: rgba(42, 27, 27, 0.55);
   display: none;
   align-items: center;
   justify-content: center;
@@ -652,23 +661,23 @@ button {
   border-radius: 999px;
   padding: 11px 18px;
   font-weight: 500;
-  border: 1px solid var(--rosa);
+  border: 1px solid var(--rojo);
 }
 .btn-principal {
-  background: var(--rosa);
+  background: var(--rojo);
   color: var(--blanco);
 }
 .btn-principal:hover {
-  background: var(--rosa-oscuro);
+  background: var(--rojo-oscuro);
 }
 .btn-principal:disabled {
-  background: #d9ccd1;
-  border-color: #d9ccd1;
+  background: #d8cdc6;
+  border-color: #d8cdc6;
   cursor: not-allowed;
 }
 .btn-secundario {
   background: var(--blanco);
-  color: var(--rosa);
+  color: var(--rojo);
 }
 
 .ficha {
@@ -678,7 +687,7 @@ button {
 .ficha-imagen {
   border-radius: 14px;
   overflow: hidden;
-  background: var(--rosa-suave);
+  background: var(--rojo-suave);
   aspect-ratio: 1 / 1;
 }
 .ficha-imagen img {
@@ -758,4 +767,396 @@ button {
   .catalogo {
     grid-template-columns: repeat(4, 1fr);
   }
+}
+
+
+/* =====================================================
+   TEMA NAVIDEÑO
+   Todo lo navideño está aquí abajo. Para quitar la Navidad
+   en enero, borra esta sección (o desde "TEMA NAVIDEÑO" hasta el final).
+   ===================================================== */
+
+/* ---------- Nieve: copos que caen, se mueven y se desvanecen ----------
+   Cuatro capas que cubren toda la página y se mueven sin parar.
+   No bloquean clics (pointer-events: none).
+   Más rápida: baja los segundos de animation-duration.
+   Más lenta: súbelos. Menos nieve: baja el opacity de abajo. */
+html::before,
+html::after,
+body::before,
+body::after {
+  opacity: 1;
+}
+
+/* Capa 1: copos grandes (los más rápidos) */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 5;
+  pointer-events: none;
+  background-image:
+    radial-gradient(circle at 175px 87px, #fff 0 1.5px, rgba(165, 195, 230, 0.85) 2.4px, transparent 3.4px),
+    radial-gradient(circle at 34px 47px, #fff 0 1.8px, rgba(165, 195, 230, 0.85) 2.9px, transparent 4.1px),
+    radial-gradient(circle at 58px 197px, #fff 0 1.7px, rgba(165, 195, 230, 0.85) 2.6px, transparent 3.7px),
+    radial-gradient(circle at 269px 119px, #fff 0 1.3px, rgba(165, 195, 230, 0.85) 2.0px, transparent 2.9px),
+    radial-gradient(circle at 232px 224px, #fff 0 1.3px, rgba(165, 195, 230, 0.85) 2.0px, transparent 2.9px),
+    radial-gradient(circle at 56px 292px, #fff 0 1.6px, rgba(165, 195, 230, 0.85) 2.4px, transparent 3.5px),
+    radial-gradient(circle at 299px 73px, #fff 0 1.9px, rgba(165, 195, 230, 0.85) 3.0px, transparent 4.3px),
+    radial-gradient(circle at 332px 331px, #fff 0 1.7px, rgba(165, 195, 230, 0.85) 2.6px, transparent 3.7px),
+    radial-gradient(circle at 41px 305px, #fff 0 1.7px, rgba(165, 195, 230, 0.85) 2.6px, transparent 3.7px),
+    radial-gradient(circle at 35px 123px, #fff 0 1.3px, rgba(165, 195, 230, 0.85) 2.0px, transparent 2.9px),
+    radial-gradient(circle at 78px 158px, #fff 0 1.6px, rgba(165, 195, 230, 0.85) 2.4px, transparent 3.5px),
+    radial-gradient(circle at 286px 70px, #fff 0 1.7px, rgba(165, 195, 230, 0.85) 2.6px, transparent 3.7px),
+    radial-gradient(circle at 296px 359px, #fff 0 1.4px, rgba(165, 195, 230, 0.85) 2.2px, transparent 3.1px),
+    radial-gradient(circle at 307px 302px, #fff 0 1.7px, rgba(165, 195, 230, 0.85) 2.7px, transparent 3.8px);
+  background-repeat: repeat;
+  background-size: 380px 380px;
+  /* Se ve en toda la pantalla; solo se desvanece en los bordes de arriba y abajo */
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 5%, #000 90%, transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0%, #000 5%, #000 90%, transparent 100%);
+  animation-name: nieve-grande;
+  animation-duration: 11s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes nieve-grande {
+  0% { background-position: 0px 0px; }
+  12.5% { background-position: 16px 48px; }
+  25% { background-position: 22px 95px; }
+  37.5% { background-position: 16px 142px; }
+  50% { background-position: 0px 190px; }
+  62.5% { background-position: -16px 238px; }
+  75% { background-position: -22px 285px; }
+  87.5% { background-position: -16px 332px; }
+  100% { background-position: 0px 380px; }
+}
+
+/* Capa 2: copos pequeños */
+body::after {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 5;
+  pointer-events: none;
+  background-image:
+    radial-gradient(circle at 52px 117px, #fff 0 1.0px, rgba(165, 195, 230, 0.85) 1.5px, transparent 2.2px),
+    radial-gradient(circle at 172px 82px, #fff 0 0.9px, rgba(165, 195, 230, 0.85) 1.4px, transparent 2.0px),
+    radial-gradient(circle at 65px 212px, #fff 0 0.9px, rgba(165, 195, 230, 0.85) 1.4px, transparent 2.0px),
+    radial-gradient(circle at 141px 56px, #fff 0 0.9px, rgba(165, 195, 230, 0.85) 1.4px, transparent 2.0px),
+    radial-gradient(circle at 70px 211px, #fff 0 0.7px, rgba(165, 195, 230, 0.85) 1.0px, transparent 1.5px),
+    radial-gradient(circle at 104px 248px, #fff 0 0.9px, rgba(165, 195, 230, 0.85) 1.5px, transparent 2.1px),
+    radial-gradient(circle at 27px 47px, #fff 0 1.0px, rgba(165, 195, 230, 0.85) 1.6px, transparent 2.3px),
+    radial-gradient(circle at 69px 245px, #fff 0 0.8px, rgba(165, 195, 230, 0.85) 1.2px, transparent 1.7px),
+    radial-gradient(circle at 20px 121px, #fff 0 1.1px, rgba(165, 195, 230, 0.85) 1.8px, transparent 2.5px),
+    radial-gradient(circle at 199px 207px, #fff 0 1.1px, rgba(165, 195, 230, 0.85) 1.7px, transparent 2.4px),
+    radial-gradient(circle at 167px 123px, #fff 0 0.7px, rgba(165, 195, 230, 0.85) 1.0px, transparent 1.5px),
+    radial-gradient(circle at 94px 148px, #fff 0 0.9px, rgba(165, 195, 230, 0.85) 1.4px, transparent 2.0px),
+    radial-gradient(circle at 39px 176px, #fff 0 1.1px, rgba(165, 195, 230, 0.85) 1.8px, transparent 2.5px),
+    radial-gradient(circle at 104px 15px, #fff 0 0.8px, rgba(165, 195, 230, 0.85) 1.2px, transparent 1.7px),
+    radial-gradient(circle at 219px 32px, #fff 0 0.7px, rgba(165, 195, 230, 0.85) 1.1px, transparent 1.6px),
+    radial-gradient(circle at 247px 15px, #fff 0 0.9px, rgba(165, 195, 230, 0.85) 1.4px, transparent 2.0px);
+  background-repeat: repeat;
+  background-size: 260px 260px;
+  /* Se ve en toda la pantalla; solo se desvanece en los bordes de arriba y abajo */
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 5%, #000 90%, transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0%, #000 5%, #000 90%, transparent 100%);
+  animation-name: nieve-chica;
+  animation-duration: 18s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes nieve-chica {
+  0% { background-position: 0px 0px; }
+  12.5% { background-position: 10px 32px; }
+  25% { background-position: 14px 65px; }
+  37.5% { background-position: 10px 98px; }
+  50% { background-position: 0px 130px; }
+  62.5% { background-position: -10px 162px; }
+  75% { background-position: -14px 195px; }
+  87.5% { background-position: -10px 228px; }
+  100% { background-position: 0px 260px; }
+}
+
+/* Capa 3: copos medianos */
+html::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 5;
+  pointer-events: none;
+  background-image:
+    radial-gradient(circle at 67px 22px, #fff 0 1.4px, rgba(165, 195, 230, 0.85) 2.1px, transparent 3.0px),
+    radial-gradient(circle at 135px 124px, #fff 0 1.0px, rgba(165, 195, 230, 0.85) 1.5px, transparent 2.2px),
+    radial-gradient(circle at 62px 289px, #fff 0 0.9px, rgba(165, 195, 230, 0.85) 1.5px, transparent 2.1px),
+    radial-gradient(circle at 226px 26px, #fff 0 0.9px, rgba(165, 195, 230, 0.85) 1.4px, transparent 2.0px),
+    radial-gradient(circle at 121px 129px, #fff 0 1.2px, rgba(165, 195, 230, 0.85) 1.9px, transparent 2.7px),
+    radial-gradient(circle at 23px 297px, #fff 0 1.0px, rgba(165, 195, 230, 0.85) 1.6px, transparent 2.3px),
+    radial-gradient(circle at 289px 224px, #fff 0 1.0px, rgba(165, 195, 230, 0.85) 1.6px, transparent 2.3px),
+    radial-gradient(circle at 152px 13px, #fff 0 1.4px, rgba(165, 195, 230, 0.85) 2.2px, transparent 3.1px),
+    radial-gradient(circle at 91px 226px, #fff 0 1.1px, rgba(165, 195, 230, 0.85) 1.8px, transparent 2.5px),
+    radial-gradient(circle at 89px 120px, #fff 0 1.5px, rgba(165, 195, 230, 0.85) 2.3px, transparent 3.3px),
+    radial-gradient(circle at 182px 62px, #fff 0 0.9px, rgba(165, 195, 230, 0.85) 1.5px, transparent 2.1px),
+    radial-gradient(circle at 59px 193px, #fff 0 1.4px, rgba(165, 195, 230, 0.85) 2.2px, transparent 3.2px);
+  background-repeat: repeat;
+  background-size: 320px 320px;
+  /* Se ve en toda la pantalla; solo se desvanece en los bordes de arriba y abajo */
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 5%, #000 90%, transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0%, #000 5%, #000 90%, transparent 100%);
+  animation-name: nieve-mediana;
+  animation-duration: 14s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes nieve-mediana {
+  0% { background-position: 0px 0px; }
+  12.5% { background-position: 13px 40px; }
+  25% { background-position: 18px 80px; }
+  37.5% { background-position: 13px 120px; }
+  50% { background-position: 0px 160px; }
+  62.5% { background-position: -13px 200px; }
+  75% { background-position: -18px 240px; }
+  87.5% { background-position: -13px 280px; }
+  100% { background-position: 0px 320px; }
+}
+
+/* Capa 4: copos diminutos (los más lentos) */
+html::after {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 5;
+  pointer-events: none;
+  background-image:
+    radial-gradient(circle at 123px 123px, #fff 0 0.7px, rgba(165, 195, 230, 0.85) 1.0px, transparent 1.5px),
+    radial-gradient(circle at 74px 133px, #fff 0 0.8px, rgba(165, 195, 230, 0.85) 1.3px, transparent 1.8px),
+    radial-gradient(circle at 108px 30px, #fff 0 0.6px, rgba(165, 195, 230, 0.85) 1.0px, transparent 1.4px),
+    radial-gradient(circle at 61px 84px, #fff 0 0.6px, rgba(165, 195, 230, 0.85) 1.0px, transparent 1.4px),
+    radial-gradient(circle at 170px 88px, #fff 0 0.9px, rgba(165, 195, 230, 0.85) 1.3px, transparent 1.9px),
+    radial-gradient(circle at 166px 25px, #fff 0 0.7px, rgba(165, 195, 230, 0.85) 1.0px, transparent 1.5px),
+    radial-gradient(circle at 42px 94px, #fff 0 0.7px, rgba(165, 195, 230, 0.85) 1.0px, transparent 1.5px),
+    radial-gradient(circle at 163px 182px, #fff 0 0.6px, rgba(165, 195, 230, 0.85) 0.9px, transparent 1.3px),
+    radial-gradient(circle at 18px 162px, #fff 0 0.8px, rgba(165, 195, 230, 0.85) 1.3px, transparent 1.8px);
+  background-repeat: repeat;
+  background-size: 200px 200px;
+  /* Se ve en toda la pantalla; solo se desvanece en los bordes de arriba y abajo */
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 5%, #000 90%, transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0%, #000 5%, #000 90%, transparent 100%);
+  animation-name: nieve-diminuta;
+  animation-duration: 22s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes nieve-diminuta {
+  0% { background-position: 0px 0px; }
+  12.5% { background-position: 7px 25px; }
+  25% { background-position: 10px 50px; }
+  37.5% { background-position: 7px 75px; }
+  50% { background-position: 0px 100px; }
+  62.5% { background-position: -7px 125px; }
+  75% { background-position: -10px 150px; }
+  87.5% { background-position: -7px 175px; }
+  100% { background-position: 0px 200px; }
+}
+
+/* ---------- Encabezado: franja de bastón de caramelo ---------- */
+.encabezado {
+  border-bottom: none;
+  box-shadow: 0 2px 10px rgba(42, 27, 27, 0.08);
+}
+.encabezado::after {
+  content: "";
+  display: block;
+  height: 6px;
+  background: repeating-linear-gradient(
+    -45deg,
+    var(--rojo) 0 12px,
+    var(--blanco) 12px 24px
+  );
+}
+.marca-logo {
+  background: linear-gradient(135deg, var(--rojo), var(--dorado));
+  box-shadow: 0 0 0 2px var(--blanco), 0 0 0 4px var(--verde-pino);
+}
+.marca-nombre::after {
+  content: " 🎄";
+  letter-spacing: 0;
+}
+.contador {
+  color: var(--rojo);
+}
+
+/* ---------- Portada: fondo pino con luces ---------- */
+.portada {
+  position: relative;
+  color: var(--blanco);
+  background:
+    radial-gradient(circle at 15% 20%, rgba(255, 255, 255, 0.12) 0 2px, transparent 3px),
+    radial-gradient(circle at 80% 35%, rgba(255, 255, 255, 0.1) 0 2px, transparent 3px),
+    linear-gradient(180deg, var(--verde-pino) 0%, var(--verde-pino-oscuro) 100%);
+  padding-top: 44px;
+  border-bottom: 4px solid var(--dorado);
+  overflow: hidden;
+}
+/* El texto queda por encima de la guirnalda */
+.portada > * {
+  position: relative;
+  z-index: 1;
+}
+.portada::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 14px;
+  background:
+    radial-gradient(circle at 12px 7px, #ffd45c 0 4px, transparent 5px) 0 0 / 48px 14px repeat-x,
+    radial-gradient(circle at 36px 7px, #ff6b6b 0 4px, transparent 5px) 0 0 / 48px 14px repeat-x;
+  animation: luces 2.4s ease-in-out infinite alternate;
+}
+@keyframes luces {
+  from {
+    opacity: 0.55;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .portada::before {
+    animation: none;
+  }
+}
+.portada h2::before {
+  content: "🎁 ";
+}
+.portada h2::after {
+  content: " ✨";
+}
+.portada p {
+  color: rgba(255, 255, 255, 0.88);
+}
+.aviso-descuentos {
+  background: var(--blanco);
+  border: 2px dashed var(--dorado);
+  color: var(--rojo-oscuro) !important;
+  font-weight: 600;
+}
+.aviso-descuentos::before {
+  content: "🎅 ";
+}
+
+/* ---------- Buscador, chips y botones ---------- */
+.caja-buscador:focus-within {
+  border-color: var(--verde-pino);
+}
+.chip:hover {
+  border-color: var(--verde-pino);
+}
+.chip.activa {
+  background: var(--verde-pino);
+  border-color: var(--verde-pino);
+}
+.titulo-seccion::before {
+  content: "❄ ";
+  color: var(--verde-pino);
+}
+
+/* ---------- Tarjetas de producto ---------- */
+.tarjeta {
+  border-top: 3px solid var(--rojo);
+}
+.tarjeta:nth-child(even) {
+  border-top-color: var(--verde-pino);
+}
+.tarjeta-imagen {
+  background: var(--rojo-suave);
+}
+.etiqueta {
+  background: var(--rojo);
+  box-shadow: 0 2px 6px rgba(138, 21, 34, 0.35);
+}
+.etiqueta.agotado {
+  background: var(--tinta);
+}
+.precio-actual {
+  color: var(--rojo);
+}
+.item-ahorro,
+.fila-descuento {
+  color: var(--verde-pino);
+}
+.item-ahorro {
+  font-weight: 600;
+}
+
+/* ---------- Carrito lateral ---------- */
+.carrito-cabecera {
+  background: var(--rojo);
+  color: var(--blanco);
+  border-bottom: 4px solid var(--dorado);
+}
+.carrito-cabecera h2::before {
+  content: "🎁 ";
+}
+.carrito-cabecera .btn-cerrar {
+  background: var(--blanco);
+  color: var(--rojo);
+}
+.totales {
+  background: var(--rojo-suave);
+  border: 1px dashed var(--rojo);
+}
+.fila-total {
+  color: var(--rojo-oscuro);
+}
+.mensaje-ciudad {
+  color: var(--verde-pino);
+}
+
+/* ---------- Ventanas (modales) ---------- */
+.modal-caja {
+  border-top: 6px solid var(--rojo);
+}
+.ficha-categoria {
+  color: var(--verde-pino);
+}
+
+/* ---------- Pie de página ---------- */
+.pie {
+  background: var(--verde-pino-oscuro);
+  color: rgba(255, 255, 255, 0.85);
+  border-top: 4px solid var(--dorado);
+}
+.redes a {
+  color: var(--blanco);
+  border-color: rgba(255, 255, 255, 0.45);
+}
+.redes a:hover {
+  border-color: var(--dorado);
+  color: #ffd45c;
+}
+.pie::after {
+  content: "🎄 ¡Felices fiestas! 🎄";
+  display: block;
+  margin-top: 8px;
+  font-weight: 500;
+  color: #ffd45c;
 }
